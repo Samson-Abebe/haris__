@@ -1274,8 +1274,7 @@ def pass___1():
 
     # Business Logic Processing Core Block
     if decision_action == 'approve':
-        # Put your database execution queries here:
-        # e.g., db.execute("UPDATE invoices SET status='approved' WHERE id=%s", invoice_id)
+  
       
         mon=re_mogo("invoices")
         nv=2
@@ -1618,8 +1617,7 @@ def process_security_credential_update():
     password = data.get('new_password', '').strip()
     otp_code = data.get('otp_token', '').strip()
 
-   
-    # (Mock condition: replacing with your actual database queries / Redis OTP verification checks)
+
     mon=re_mogo("otp")
     mv=mon.find_one({"_id":ObjectId(session["o_t_t"]),"number":int(otp_code)},{"time":1,"phone":1})
     is_otp_valid =True
