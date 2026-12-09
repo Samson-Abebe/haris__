@@ -358,7 +358,13 @@ This project demonstrates practical experience in:
 | Demo | https://haris-1.onrender.com |
 
 ---
+![sample](screenshots/photo_2026-12-08_16-57-31.jpg)
+![sample](screenshots/photo_2026-12-08_16-57-59.jpg)
+![sample](screenshots/photo_2026-12-08_16-58-05.jpg)
+![sample](screenshots/photo_2026-12-08_16-58-13.jpg)
+![sample](screenshots/photo_2026-12-08_16-58-26.jpg)
 
-**Developed by Samson Abebe**
+	
+
 
 *Building practical software solutions that automate business operations, improve accountability, and simplify complex workflows.*
